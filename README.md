@@ -98,4 +98,4 @@ Visit http://localhost:8000/docs for interactive Swagger UI.
 
 ## 👨‍💻 Author
 
-B.Tech Final Year Project — Computer Science & Engineering
+Aryan Arora — Computer Science & Engineering
